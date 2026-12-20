@@ -49,9 +49,7 @@ const App = () => {
                   <h3 className="text-xl font-bold text-slate-800">
                     Recent Transactions
                   </h3>
-                  <span className="text-indigo-600 text-sm font-medium">
-                    View All
-                  </span>
+                  
                 </div>
 
                 <div className="space-y-4 h-fit max-h-100 overflow-auto">
