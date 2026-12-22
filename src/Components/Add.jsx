@@ -10,13 +10,14 @@ const Add = ({setToggle,setData,data,form,setForm,update,setUpdate}) => {
     let handleSubmit = (e)=>{
         let newData = {
         ...form,
+        id: crypto.randomUUID(),
         date: new Date().toLocaleDateString('en-IN')
     }
         setToggle(pre=>!pre)
         e.preventDefault();
         if(update!=null){
             let copy = [...data]
-            copy[update]=form
+            copy[update]= form
             setData(copy)
             setUpdate(null)
         }else{

@@ -2,7 +2,7 @@ import React from 'react'
 
 const Navbar = ({ setToggle, setForm }) => {
   return (
-    <nav className="bg-white px-6 py-4 shadow-sm">
+    <nav className="bg-white px-6 py-4 shadow-sm fixed w-full">
       <div className="max-w-6xl mx-auto flex justify-between items-center">
         <h1 className="text-2xl font-bold text-indigo-600">
           ExpenseFlow
